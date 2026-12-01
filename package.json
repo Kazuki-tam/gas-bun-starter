@@ -36,7 +36,7 @@
 		"check:task": "bunx @biomejs/biome check --write _tasks"
 	},
 	"devDependencies": {
-		"@biomejs/biome": "2.6.4",
+		"@biomejs/biome": "2.6.9",
 		"@google/clasp": "^3.4.1",
 		"@types/bun": "^1.4.4",
 		"@types/google-apps-script": "^2.0.14",
