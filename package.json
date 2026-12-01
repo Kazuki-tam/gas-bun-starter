@@ -39,7 +39,7 @@
 		"@biomejs/biome": "2.6.4",
 		"@google/clasp": "^3.4.1",
 		"@types/bun": "^1.4.4",
-		"@types/google-apps-script": "^2.0.14",
+		"@types/google-apps-script": "^2.0.18",
 		"gas-entry-generator": "^3.0.0",
 		"npm-run-all2": "^9.0.4",
 		"rimraf": "^6.1.3",
